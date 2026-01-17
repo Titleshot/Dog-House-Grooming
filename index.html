@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog House Grooming - Lenexa, KS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Open+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    .font-display {
+      font-family: 'Fredoka', system-ui, sans-serif;
+    }
+    .font-body {
+      font-family: 'Open Sans', system-ui, sans-serif;
+    }
+    @keyframes bounce-soft {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-10px) scale(1.02); }
+    }
+    @keyframes float-gentle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+    @keyframes wiggle-tail {
+      0%, 100% { transform: rotate(0deg); }
+      25% { transform: rotate(8deg); }
+      75% { transform: rotate(-8deg); }
+    }
+    @keyframes shimmer {
+      0% { background-position: -200% center; }
+      100% { background-position: 200% center; }
+    }
+    .bounce-animation {
+      animation: bounce-soft 3s ease-in-out infinite;
+    }
+    .float-animation {
+      animation: float-gentle 4s ease-in-out infinite;
+    }
+    .wiggle-animation {
+      animation: wiggle-tail 1.5s ease-in-out infinite;
+    }
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-10px);
+    }
+    .shimmer-effect {
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      background-size: 200% 100%;
+      animation: shimmer 3s infinite;
+    }
+    .heart-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 45 C 20 35, 10 30, 10 20 Q 10 10, 20 10 Q 25 10, 30 15 Q 35 10, 40 10 Q 50 10, 50 20 C 50 30, 40 35, 30 45 Z' fill='rgba(255,255,255,0.08)'/%3E%3C/svg%3E");
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full font-body">
+  <div id="app-container" class="w-full h-full overflow-auto" style="background-color: #FFF7ED;"><!-- Hero Section -->
+   <header class="relative overflow-hidden" style="background: linear-gradient(135deg, #FB923C 0%, #F97316 50%, #EA580C 100%);">
+    <div class="absolute inset-0 heart-pattern"></div>
+    <div class="absolute inset-0 shimmer-effect opacity-20"></div>
+    <div class="relative max-w-7xl mx-auto px-6 py-20 md:py-28">
+     <div class="flex flex-col lg:flex-row items-center gap-12"><!-- Content -->
+      <div class="flex-1 text-center lg:text-left">
+       <div class="inline-flex items-center gap-2 px-5 py-3 rounded-full mb-6" style="background-color: rgba(255,255,255,0.95); box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+        <div class="flex items-center gap-1" style="color: #FBBF24;">
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+         </svg>
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+         </svg>
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+         </svg>
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+         </svg>
+         <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+          <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+         </svg>
+        </div><span id="rating-display" class="font-bold text-lg" style="color: #0F172A;">4.8</span> <span style="color: #64748B;">·</span> <span id="review-count-display" style="color: #64748B;">92 Reviews</span>
+       </div>
+       <h1 id="business-name" class="font-display text-5xl md:text-7xl font-bold mb-4" style="color: #FFFFFF; text-shadow: 0 4px 20px rgba(0,0,0,0.3);">Dog House</h1>
+       <p id="business-type" class="text-2xl md:text-3xl font-bold mb-6" style="color: #FEF3C7;">Grooming</p>
+       <p id="hero-heading" class="text-xl md:text-2xl font-bold mb-4 opacity-95" style="color: #FFFFFF;">Where Your Dog is Treated Like Royalty</p>
+       <p id="hero-subheading" class="text-lg mb-6 opacity-90" style="color: #FED7AA;">Friendly • Professional • Gentle Care Since Day One</p>
+       <div class="inline-block px-5 py-3 rounded-full mb-8" style="background-color: rgba(254, 243, 199, 0.95);"><span id="badge-text" class="font-bold text-lg" style="color: #92400E;">🏆 The Groomer of Lenexa</span>
+       </div>
+       <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"><a href="tel:9135994222" id="cta-button" class="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-2xl font-bold text-lg transition-all hover:scale-105" style="background-color: #0EA5E9; color: #FFFFFF; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.4);">
+         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+         </svg><span id="cta-text">Book Appointment</span> </a> <a href="https://maps.google.com/?q=13506+W+93rd+St+Lenexa+KS+66215" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-3 px-10 py-5 rounded-2xl font-bold text-lg transition-all hover:scale-105" style="border: 3px solid #FFFFFF; color: #FFFFFF; background-color: rgba(255,255,255,0.15);">
+         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+         </svg> Get Directions </a>
+       </div>
+      </div><!-- Illustration -->
+      <div class="flex-shrink-0 bounce-animation">
+       <svg width="280" height="280" viewbox="0 0 280 280" class="drop-shadow-2xl"><!-- Background Circle --> <circle cx="140" cy="140" r="130" fill="rgba(255,255,255,0.2)" /> <circle cx="140" cy="140" r="110" fill="rgba(255,255,255,0.3)" /> <!-- Dog House --> <g transform="translate(140, 180)"><!-- House Base -->
+         <rect x="-60" y="-30" width="120" height="80" rx="8" fill="#DC2626" /> <!-- House Roof -->
+         <path d="M -75 -30 L 0 -70 L 75 -30 Z" fill="#991B1B" /> <!-- Roof Shine -->
+         <path d="M -60 -30 L 0 -65 L 60 -30 Z" fill="#B91C1C" opacity="0.7" /> <!-- Door Opening -->
+         <ellipse cx="0" cy="10" rx="35" ry="40" fill="#0F172A" /> <!-- Door Frame -->
+         <ellipse cx="0" cy="10" rx="38" ry="43" fill="none" stroke="#78350F" stroke-width="4" /> <!-- Window -->
+         <rect x="30" y="-15" width="20" height="20" rx="3" fill="#FEF3C7" />
+         <line x1="40" y1="-15" x2="40" y2="5" stroke="#F97316" stroke-width="2" />
+         <line x1="30" y1="-5" x2="50" y2="-5" stroke="#F97316" stroke-width="2" /> <!-- Sign -->
+         <rect x="-50" y="0" width="30" height="15" rx="3" fill="#FEF3C7" />
+         <text x="-35" y="11" font-size="8" font-weight="bold" fill="#F97316" text-anchor="middle" font-family="Arial">
+          HOME
+         </text>
+        </g> <!-- Schnauzer Dog --> <g transform="translate(140, 170)"><!-- Body -->
+         <ellipse cx="0" cy="15" rx="35" ry="25" fill="#94A3B8" /> <!-- Head -->
+         <circle cx="0" cy="-10" r="22" fill="#94A3B8" /> <!-- Beard/Snout -->
+         <ellipse cx="0" cy="0" rx="18" ry="15" fill="#CBD5E1" /> <!-- Ears -->
+         <ellipse cx="-15" cy="-18" rx="8" ry="12" fill="#64748B" transform="rotate(-15 -15 -18)" />
+         <ellipse cx="15" cy="-18" rx="8" ry="12" fill="#64748B" transform="rotate(15 15 -18)" /> <!-- Eyes -->
+         <circle cx="-8" cy="-12" r="4" fill="#0F172A" />
+         <circle cx="8" cy="-12" r="4" fill="#0F172A" />
+         <circle cx="-7" cy="-13" r="2" fill="#FFFFFF" />
+         <circle cx="9" cy="-13" r="2" fill="#FFFFFF" /> <!-- Nose -->
+         <ellipse cx="0" cy="3" rx="6" ry="5" fill="#0F172A" /> <!-- Mouth -->
+         <path d="M -8 7 Q 0 12 8 7" stroke="#0F172A" stroke-width="2" fill="none" stroke-linecap="round" /> <!-- Collar -->
+         <ellipse cx="0" cy="8" rx="18" ry="5" fill="#0EA5E9" />
+         <circle cx="0" cy="8" r="4" fill="#FBBF24" /> <!-- Legs -->
+         <rect x="-25" y="35" width="10" height="25" rx="5" fill="#64748B" />
+         <rect x="-8" y="35" width="10" height="25" rx="5" fill="#64748B" />
+         <rect x="-2" y="35" width="10" height="25" rx="5" fill="#64748B" />
+         <rect x="15" y="35" width="10" height="25" rx="5" fill="#64748B" /> <!-- Tail -->
+         <g class="wiggle-animation">
+          <path d="M 32 10 Q 42 5 48 15" stroke="#64748B" stroke-width="10" fill="none" stroke-linecap="round" />
+         </g> <!-- Eyebrows (Schnauzer characteristic) -->
+         <path d="M -12 -15 L -4 -14" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+         <path d="M 12 -15 L 4 -14" stroke="#475569" stroke-width="2" stroke-linecap="round" />
+        </g> <!-- Floating Hearts --> <g class="float-animation" fill="#FB923C" opacity="0.7">
+         <path d="M 60 80 C 50 70, 40 65, 40 55 Q 40 45, 50 45 Q 55 45, 60 50 Q 65 45, 70 45 Q 80 45, 80 55 C 80 65, 70 70, 60 80 Z" transform="scale(0.3)" />
+        </g> <g class="float-animation" style="animation-delay: 0.5s;" fill="#0EA5E9" opacity="0.7">
+         <path d="M 200 100 C 190 90, 180 85, 180 75 Q 180 65, 190 65 Q 195 65, 200 70 Q 205 65, 210 65 Q 220 65, 220 75 C 220 85, 210 90, 200 100 Z" transform="scale(0.3)" />
+        </g> <!-- Stars/Sparkles --> <g fill="#FEF3C7">
+         <circle cx="70" cy="60" r="4" />
+         <circle cx="210" cy="70" r="5" />
+         <circle cx="80" cy="220" r="4" />
+         <circle cx="200" cy="210" r="5" />
+         <polygon points="50,140 52,146 47,146" fill="#FFFFFF" />
+         <polygon points="230,130 232,136 227,136" fill="#FFFFFF" />
+        </g>
+       </svg>
+      </div>
+     </div>
+    </div><!-- Wave Bottom -->
+    <div class="absolute bottom-0 left-0 right-0">
+     <svg viewbox="0 0 1440 100" fill="none" xmlns="http://www.w3.org/2000/svg" preserveaspectratio="none" class="w-full h-16"><path d="M0 100L60 90C120 80 240 60 360 50C480 40 600 40 720 45C840 50 960 60 1080 65C1200 70 1320 70 1380 70L1440 70V100H0Z" fill="#FFF7ED" />
+     </svg>
+    </div>
+   </header><!-- Info Cards -->
+   <section class="py-12" style="background-color: #FFF7ED;">
+    <div class="max-w-7xl mx-auto px-6">
+     <div class="grid grid-cols-1 md:grid-cols-2 gap-6"><!-- Location Card -->
+      <div class="card-hover rounded-3xl p-6" style="background: linear-gradient(135deg, #FFFFFF 0%, #FFF7ED 100%); box-shadow: 0 10px 30px rgba(251, 146, 60, 0.15);">
+       <div class="flex items-start gap-4">
+        <div class="w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, #FB923C, #F97316);">
+         <svg class="w-8 h-8" fill="none" stroke="#FFFFFF" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+         </svg>
+        </div>
+        <div>
+         <h3 class="font-display font-bold text-lg mb-2" style="color: #0F172A;">Visit Us</h3>
+         <p id="address-display" class="text-sm leading-relaxed" style="color: #64748B;">13506 W 93rd St</p>
+         <p id="city-state-display" class="text-sm leading-relaxed" style="color: #64748B;">Lenexa, KS 66215</p>
+        </div>
+       </div>
+      </div><!-- Phone Card -->
+      <div class="card-hover rounded-3xl p-6" style="background: linear-gradient(135deg, #FFFFFF 0%, #FFF7ED 100%); box-shadow: 0 10px 30px rgba(251, 146, 60, 0.15);">
+       <div class="flex items-start gap-4">
+        <div class="w-16 h-16 rounded-2xl flex items-center justify-center flex-shrink-0" style="background: linear-gradient(135deg, #0EA5E9, #0284C7);">
+         <svg class="w-8 h-8" fill="none" stroke="#FFFFFF" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+         </svg>
+        </div>
+        <div>
+         <h3 class="font-display font-bold text-lg mb-2" style="color: #0F172A;">Call Us</h3><a href="tel:9135994222" id="phone-display" class="text-sm font-bold hover:underline" style="color: #0EA5E9;">(913) 599-4222</a>
+         <p class="text-sm mt-1" style="color: #64748B;">Kind &amp; welcoming staff</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Services Section -->
+   <section class="py-20" style="background: linear-gradient(180deg, #FFF7ED 0%, #FFFFFF 100%);">
+    <div class="max-w-7xl mx-auto px-6">
+     <div class="text-center mb-16">
+      <div class="inline-block px-6 py-3 rounded-full mb-4" style="background: linear-gradient(135deg, #FED7AA, #FDBA74);"><span class="font-bold" style="color: #9A3412;">✨ Expert Grooming</span>
+      </div>
+      <h2 id="services-title" class="font-display text-4xl md:text-5xl font-bold mb-4" style="color: #0F172A;">Professional Pet Care</h2>
+      <p class="text-xl max-w-2xl mx-auto" style="color: #64748B;">Friendly, professional, and gentle grooming for all breeds</p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-8"><!-- Service 1 -->
+      <div class="card-hover rounded-3xl p-8 text-center" style="background: linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 100%); border: 3px solid #FED7AA;">
+       <div class="w-24 h-24 mx-auto mb-6 rounded-3xl flex items-center justify-center" style="background: linear-gradient(135deg, #FB923C, #F97316);"><span class="text-5xl">✂️</span>
+       </div>
+       <h3 class="font-display text-2xl font-bold mb-4" style="color: #0F172A;">Full Grooming</h3>
+       <p class="leading-relaxed text-lg mb-4" style="color: #64748B;">Complete grooming service with expert styling tailored to your dog's breed and personality</p>
+       <div class="inline-block px-4 py-2 rounded-full" style="background-color: #FED7AA;"><span class="font-bold" style="color: #9A3412;">Terrific Job Every Time</span>
+       </div>
+      </div><!-- Service 2 -->
+      <div class="card-hover rounded-3xl p-8 text-center" style="background: linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 100%); border: 3px solid #FED7AA;">
+       <div class="w-24 h-24 mx-auto mb-6 rounded-3xl flex items-center justify-center" style="background: linear-gradient(135deg, #F97316, #EA580C);"><span class="text-5xl">🛁</span>
+       </div>
+       <h3 class="font-display text-2xl font-bold mb-4" style="color: #0F172A;">Bath &amp; Brush</h3>
+       <p class="leading-relaxed text-lg mb-4" style="color: #64748B;">Gentle bathing and thorough brushing to keep your pup clean, fresh, and comfortable</p>
+       <div class="inline-block px-4 py-2 rounded-full" style="background-color: #FED7AA;"><span class="font-bold" style="color: #9A3412;">Treated Like Royalty</span>
+       </div>
+      </div><!-- Service 3 -->
+      <div class="card-hover rounded-3xl p-8 text-center" style="background: linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 100%); border: 3px solid #FED7AA;">
+       <div class="w-24 h-24 mx-auto mb-6 rounded-3xl flex items-center justify-center" style="background: linear-gradient(135deg, #0EA5E9, #0284C7);"><span class="text-5xl">💅</span>
+       </div>
+       <h3 class="font-display text-2xl font-bold mb-4" style="color: #0F172A;">Specialty Care</h3>
+       <p class="leading-relaxed text-lg mb-4" style="color: #64748B;">Nail trimming, ear cleaning, and special attention for small dogs and all breeds</p>
+       <div class="inline-block px-4 py-2 rounded-full" style="background-color: #E0F2FE;"><span class="font-bold" style="color: #075985;">Gentle &amp; Kind</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Reviews Section -->
+   <section class="py-20" style="background-color: #FFF7ED;">
+    <div class="max-w-7xl mx-auto px-6">
+     <div class="text-center mb-16">
+      <div class="inline-block px-6 py-3 rounded-full mb-4" style="background: linear-gradient(135deg, #FEF3C7, #FDE68A);"><span class="font-bold" style="color: #92400E;">⭐ 4.8 Stars · 92 Reviews</span>
+      </div>
+      <h2 id="reviews-title" class="font-display text-4xl md:text-5xl font-bold mb-4" style="color: #0F172A;">Loved by Pet Parents</h2>
+      <p class="text-xl max-w-2xl mx-auto" style="color: #64748B;">Years of happy customers and pampered pets</p>
+     </div>
+     <div class="grid grid-cols-1 md:grid-cols-3 gap-8"><!-- Review 1 -->
+      <div class="card-hover rounded-3xl p-8" style="background: linear-gradient(135deg, #FFFFFF 0%, #FFF7ED 100%); box-shadow: 0 10px 30px rgba(251, 146, 60, 0.15);">
+       <div class="flex items-center gap-4 mb-6">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center font-bold text-xl" style="background: linear-gradient(135deg, #FB923C, #F97316); color: #FFFFFF;">
+         ML
+        </div>
+        <div>
+         <h4 class="font-display font-bold" style="color: #0F172A;">Mandy Lane</h4>
+         <p class="text-sm" style="color: #64748B;">Local Guide · 3 months ago</p>
+        </div>
+       </div>
+       <div class="flex items-center gap-1 mb-4" style="color: #FBBF24;">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+       </div>
+       <p class="leading-relaxed mb-4" style="color: #64748B;">"Our miniature schnauzer has been going here for 5 years and the girls do such a terrific job. We have never had an issue and they greet us kindly as well as Poe."</p>
+       <div class="flex items-center gap-2"><span class="text-2xl">🐾</span> <span class="text-sm font-bold" style="color: #FB923C;">5-Year Customer</span>
+       </div>
+      </div><!-- Review 2 -->
+      <div class="card-hover rounded-3xl p-8" style="background: linear-gradient(135deg, #FFFFFF 0%, #FFF7ED 100%); box-shadow: 0 10px 30px rgba(251, 146, 60, 0.15);">
+       <div class="flex items-center gap-4 mb-6">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center font-bold text-xl" style="background: linear-gradient(135deg, #0EA5E9, #0284C7); color: #FFFFFF;">
+         AD
+        </div>
+        <div>
+         <h4 class="font-display font-bold" style="color: #0F172A;">Andrea Doshan</h4>
+         <p class="text-sm" style="color: #64748B;">5 months ago</p>
+        </div>
+       </div>
+       <div class="flex items-center gap-1 mb-4" style="color: #FBBF24;">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+       </div>
+       <p class="leading-relaxed mb-4" style="color: #64748B;">"I can't say enough great things about The Dog House Groomer! My 5 lb Maltese, Bear, is treated like royalty every time. The staff is incredibly friendly, professional, and gentle—which means everything to me."</p>
+       <div class="flex items-center gap-2"><span class="text-2xl">👑</span> <span class="text-sm font-bold" style="color: #0EA5E9;">Small Dog Parent</span>
+       </div>
+      </div><!-- Review 3 -->
+      <div class="card-hover rounded-3xl p-8" style="background: linear-gradient(135deg, #FFFFFF 0%, #FFF7ED 100%); box-shadow: 0 10px 30px rgba(251, 146, 60, 0.15);">
+       <div class="flex items-center gap-4 mb-6">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center font-bold text-xl" style="background: linear-gradient(135deg, #F97316, #EA580C); color: #FFFFFF;">
+         OK
+        </div>
+        <div>
+         <h4 class="font-display font-bold" style="color: #0F172A;">Olivia Keller</h4>
+         <p class="text-sm" style="color: #64748B;">5 months ago</p>
+        </div>
+       </div>
+       <div class="flex items-center gap-1 mb-4" style="color: #FBBF24;">
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+        <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+        </svg>
+       </div>
+       <p class="leading-relaxed mb-4" style="color: #64748B;">"We love our gals! This place is truly the best of the best! These ladies work so hard and are just too full to take on more. They're the groomer of Lenexa and always so kind to us."</p>
+       <div class="flex items-center gap-2"><span class="text-2xl">❤️</span> <span class="text-sm font-bold" style="color: #F97316;">Loyal Customer</span>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- CTA Section -->
+   <section class="py-20" style="background: linear-gradient(135deg, #FB923C 0%, #F97316 50%, #EA580C 100%);">
+    <div class="relative">
+     <div class="absolute inset-0 heart-pattern"></div>
+     <div class="relative max-w-4xl mx-auto px-6 text-center">
+      <h2 class="font-display text-4xl md:text-5xl font-bold mb-6" style="color: #FFFFFF; text-shadow: 0 4px 20px rgba(0,0,0,0.3);">Give Your Dog the Royal Treatment</h2>
+      <p class="text-2xl mb-10 opacity-95" style="color: #FED7AA;">Friendly, professional grooming in the heart of Lenexa</p><a href="tel:9135994222" class="inline-flex items-center justify-center gap-3 px-12 py-6 rounded-2xl font-bold text-xl transition-all hover:scale-105" style="background-color: #0EA5E9; color: #FFFFFF; box-shadow: 0 10px 30px rgba(14, 165, 233, 0.4);">
+       <svg class="w-7 h-7" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+       </svg> Call (913) 599-4222 </a>
+     </div>
+    </div>
+   </section><!-- Footer -->
+   <footer class="py-10" style="background-color: #0F172A;">
+    <div class="max-w-7xl mx-auto px-6">
+     <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3"><span class="text-4xl">🏠</span>
+       <div><span class="font-display text-2xl font-bold block" style="color: #FFFFFF;">Dog House Grooming</span> <span class="text-sm" style="color: #FB923C;">The Groomer of Lenexa</span>
+       </div>
+      </div>
+      <div class="text-center md:text-right">
+       <p style="color: #FED7AA;">13506 W 93rd St, Lenexa, KS 66215</p>
+       <p class="text-sm mt-2" style="color: #FDBA74;">© 2026 Dog House Grooming · All Rights Reserved</p>
+      </div>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    const defaultConfig = {
+      business_name: "Dog House",
+      business_type: "Grooming",
+      hero_heading: "Where Your Dog is Treated Like Royalty",
+      hero_subheading: "Friendly • Professional • Gentle Care Since Day One",
+      badge_text: "🏆 The Groomer of Lenexa",
+      address: "13506 W 93rd St",
+      city_state: "Lenexa, KS 66215",
+      phone: "(913) 599-4222",
+      rating: "4.8",
+      review_count: "92 Reviews",
+      cta_text: "Book Appointment",
+      services_heading: "Professional Pet Care",
+      reviews_heading: "Loved by Pet Parents",
+      background_color: "#FFF7ED",
+      secondary_color: "#FB923C",
+      text_color: "#0F172A",
+      primary_color: "#0EA5E9",
+      accent_color: "#F97316",
+      font_family: "Open Sans, system-ui, sans-serif",
+      font_size: 16
+    };
+
+    async function onConfigChange(config) {
+      const businessNameEl = document.getElementById('business-name');
+      if (businessNameEl) businessNameEl.textContent = config.business_name || defaultConfig.business_name;
+
+      const businessTypeEl = document.getElementById('business-type');
+      if (businessTypeEl) businessTypeEl.textContent = config.business_type || defaultConfig.business_type;
+
+      const heroHeadingEl = document.getElementById('hero-heading');
+      if (heroHeadingEl) heroHeadingEl.textContent = config.hero_heading || defaultConfig.hero_heading;
+
+      const heroSubheadingEl = document.getElementById('hero-subheading');
+      if (heroSubheadingEl) heroSubheadingEl.textContent = config.hero_subheading || defaultConfig.hero_subheading;
+
+      const badgeTextEl = document.getElementById('badge-text');
+      if (badgeTextEl) badgeTextEl.textContent = config.badge_text || defaultConfig.badge_text;
+
+      const addressEl = document.getElementById('address-display');
+      if (addressEl) addressEl.textContent = config.address || defaultConfig.address;
+
+      const cityStateEl = document.getElementById('city-state-display');
+      if (cityStateEl) cityStateEl.textContent = config.city_state || defaultConfig.city_state;
+
+      const phoneEl = document.getElementById('phone-display');
+      if (phoneEl) phoneEl.textContent = config.phone || defaultConfig.phone;
+
+      const ratingEl = document.getElementById('rating-display');
+      if (ratingEl) ratingEl.textContent = config.rating || defaultConfig.rating;
+
+      const reviewCountEl = document.getElementById('review-count-display');
+      if (reviewCountEl) reviewCountEl.textContent = config.review_count || defaultConfig.review_count;
+
+      const ctaTextEl = document.getElementById('cta-text');
+      if (ctaTextEl) ctaTextEl.textContent = config.cta_text || defaultConfig.cta_text;
+
+      const servicesEl = document.getElementById('services-title');
+      if (servicesEl) servicesEl.textContent = config.services_heading || defaultConfig.services_heading;
+
+      const reviewsEl = document.getElementById('reviews-title');
+      if (reviewsEl) reviewsEl.textContent = config.reviews_heading || defaultConfig.reviews_heading;
+
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryColor = config.primary_color || defaultConfig.primary_color;
+      const accentColor = config.accent_color || defaultConfig.accent_color;
+
+      const appContainer = document.getElementById('app-container');
+      if (appContainer) appContainer.style.backgroundColor = backgroundColor;
+
+      const header = document.querySelector('header');
+      if (header) header.style.background = `linear-gradient(135deg, ${secondaryColor} 0%, ${accentColor} 50%, ${accentColor} 100%)`;
+
+      const ctaButton = document.getElementById('cta-button');
+      if (ctaButton) {
+        ctaButton.style.backgroundColor = primaryColor;
+        ctaButton.style.color = '#FFFFFF';
+      }
+
+      const fontFamily = config.font_family || defaultConfig.font_family;
+      document.body.style.fontFamily = fontFamily;
+
+      const fontSize = config.font_size || defaultConfig.font_size;
+      document.body.style.fontSize = `${fontSize}px`;
+      
+      const headings = document.querySelectorAll('.font-display');
+      headings.forEach(h => {
+        if (h.classList.contains('text-7xl') || h.classList.contains('md:text-7xl')) {
+          h.style.fontSize = `${fontSize * 3.5}px`;
+        } else if (h.classList.contains('text-5xl') || h.classList.contains('md:text-5xl')) {
+          h.style.fontSize = `${fontSize * 2.5}px`;
+        } else if (h.classList.contains('text-4xl')) {
+          h.style.fontSize = `${fontSize * 2}px`;
+        } else if (h.classList.contains('text-3xl')) {
+          h.style.fontSize = `${fontSize * 1.75}px`;
+        } else if (h.classList.contains('text-2xl')) {
+          h.style.fontSize = `${fontSize * 1.5}px`;
+        }
+      });
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => {
+              config.background_color = value;
+              window.elementSdk.setConfig({ background_color: value });
+            }
+          },
+          {
+            get: () => config.secondary_color || defaultConfig.secondary_color,
+            set: (value) => {
+              config.secondary_color = value;
+              window.elementSdk.setConfig({ secondary_color: value });
+            }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => {
+              config.text_color = value;
+              window.elementSdk.setConfig({ text_color: value });
+            }
+          },
+          {
+            get: () => config.primary_color || defaultConfig.primary_color,
+            set: (value) => {
+              config.primary_color = value;
+              window.elementSdk.setConfig({ primary_color: value });
+            }
+          },
+          {
+            get: () => config.accent_color || defaultConfig.accent_color,
+            set: (value) => {
+              config.accent_color = value;
+              window.elementSdk.setConfig({ accent_color: value });
+            }
+          }
+        ],
+        borderables: [],
+        fontEditable: {
+          get: () => config.font_family || defaultConfig.font_family,
+          set: (value) => {
+            config.font_family = value;
+            window.elementSdk.setConfig({ font_family: value });
+          }
+        },
+        fontSizeable: {
+          get: () => config.font_size || defaultConfig.font_size,
+          set: (value) => {
+            config.font_size = value;
+            window.elementSdk.setConfig({ font_size: value });
+          }
+        }
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['business_name', config.business_name || defaultConfig.business_name],
+        ['business_type', config.business_type || defaultConfig.business_type],
+        ['hero_heading', config.hero_heading || defaultConfig.hero_heading],
+        ['hero_subheading', config.hero_subheading || defaultConfig.hero_subheading],
+        ['badge_text', config.badge_text || defaultConfig.badge_text],
+        ['address', config.address || defaultConfig.address],
+        ['city_state', config.city_state || defaultConfig.city_state],
+        ['phone', config.phone || defaultConfig.phone],
+        ['rating', config.rating || defaultConfig.rating],
+        ['review_count', config.review_count || defaultConfig.review_count],
+        ['cta_text', config.cta_text || defaultConfig.cta_text],
+        ['services_heading', config.services_heading || defaultConfig.services_heading],
+        ['reviews_heading', config.reviews_heading || defaultConfig.reviews_heading]
+      ]);
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9bf3d49275e26a1f',t:'MTc2ODYzMTcwMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
